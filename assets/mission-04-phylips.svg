@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="100%" height="100%" role="img" aria-label="Lab — Phylips Parking Vision">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040c1a"/><stop offset="100%" stop-color="#0d2647"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'Consolas', 'Cascadia Code', 'SFMono-Regular', monospace; }
+    .sans { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; }
+    .p { animation: p 2.2s ease-in-out infinite; }
+    @keyframes p { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  </style>
+  <rect x="2" y="2" width="556" height="92" rx="12" fill="url(#mBg)" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="24" fill="#071832" stroke="#00D2FF" stroke-width="1.2"/>
+  <rect x="35" y="35" width="26" height="26" rx="4" fill="none" stroke="#00D2FF" stroke-width="1.5" stroke-dasharray="6 3" filter="url(#glow)"/>
+  <circle cx="48" cy="48" r="5" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="1.8" fill="#00D2FF"/>
+  <text x="86" y="34" class="mono" font-size="11" fill="#00D2FF" letter-spacing="1.2">LAB // VISÃO COMPUTACIONAL</text>
+  <text x="86" y="61" class="sans" font-size="22" fill="#FFFFFF">Phylips — Monitor de Vagas</text>
+  <text x="86" y="79" class="mono" font-size="10.5" fill="#7dd3fc">PYTHON • YOLOV8 • OPENCV • FLASK • SIFT/RANSAC</text>
+  <rect x="404" y="18" width="138" height="24" rx="12" fill="#071832" stroke="#00D2FF" stroke-opacity="0.6" stroke-width="1"/>
+  <circle cx="418" cy="30" r="3.5" fill="#00D2FF" class="p" filter="url(#glow)"/>
+  <text x="478" y="34" text-anchor="middle" class="mono" font-size="10" fill="#E0F2FE">CÓDIGO PÚBLICO</text>
+</svg>

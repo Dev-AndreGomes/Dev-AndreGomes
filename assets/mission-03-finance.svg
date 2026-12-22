@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="100%" height="100%" role="img" aria-label="Mission 04 — Finance Controller">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040c1a"/><stop offset="100%" stop-color="#0d2647"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'Consolas', 'Cascadia Code', 'SFMono-Regular', monospace; }
+    .sans { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; }
+    .p { animation: p 2.2s ease-in-out infinite; }
+    @keyframes p { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  </style>
+  <rect x="2" y="2" width="556" height="92" rx="12" fill="url(#mBg)" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="24" fill="#071832" stroke="#00D2FF" stroke-width="1.2"/>
+  <polyline points="33,55 41,47 47,51 55,39 62,43" fill="none" stroke="#00D2FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+  <circle cx="55" cy="39" r="2.5" fill="#FFFFFF"/>
+  <text x="86" y="34" class="mono" font-size="11" fill="#00D2FF" letter-spacing="1.2">MISSION 04 // FULL STACK PWA</text>
+  <text x="86" y="61" class="sans" font-size="22" fill="#FFFFFF">Finance Controller</text>
+  <text x="86" y="79" class="mono" font-size="10.5" fill="#7dd3fc">NEXT.JS 16 • PRISMA 6 • NEON PG • BETTER AUTH</text>
+  <rect x="404" y="18" width="138" height="24" rx="12" fill="#071832" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
+  <circle cx="418" cy="30" r="3.5" fill="#38bdf8" class="p" filter="url(#glow)"/>
+  <text x="478" y="34" text-anchor="middle" class="mono" font-size="10" fill="#E0F2FE">PÚBLICO &amp; LIVE</text>
+</svg>

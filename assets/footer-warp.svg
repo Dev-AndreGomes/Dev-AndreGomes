@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 180" width="100%" height="100%" role="img" aria-label="Fim da Transmissão — Contato">
+  <defs>
+    <linearGradient id="bgWarp" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#050e1f"/>
+      <stop offset="100%" stop-color="#0c264a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050e1f" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00D2FF" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#050e1f" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="warpClip">
+      <rect x="6" y="6" width="1188" height="168" rx="16"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'Consolas', 'Cascadia Code', 'SFMono-Regular', monospace; }
+    .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; letter-spacing: 2.5px; }
+    .tw { animation: t 3.5s ease-in-out infinite; }
+    @keyframes t { 0%,100%{ opacity:0.25 } 50%{ opacity:1 } }
+  </style>
+
+  <rect x="6" y="6" width="1188" height="168" rx="16" fill="url(#bgWarp)" stroke="#123261" stroke-width="1.5"/>
+  <g clip-path="url(#warpClip)">
+    <g stroke="#00D2FF" stroke-opacity="0.24" stroke-width="1.2" stroke-linecap="round">
+      <line x1="600" y1="220" x2="80" y2="20"/>
+      <line x1="600" y1="220" x2="210" y2="12"/>
+      <line x1="600" y1="220" x2="350" y2="16"/>
+      <line x1="600" y1="220" x2="480" y2="10"/>
+      <line x1="600" y1="220" x2="720" y2="10"/>
+      <line x1="600" y1="220" x2="850" y2="16"/>
+      <line x1="600" y1="220" x2="990" y2="12"/>
+      <line x1="600" y1="220" x2="1120" y2="20"/>
+    </g>
+    <g fill="#E0F2FE">
+      <circle cx="140" cy="48" r="1.4" class="tw"/>
+      <circle cx="320" cy="34" r="1.2" opacity="0.7"/>
+      <circle cx="880" cy="36" r="1.4" class="tw"/>
+      <circle cx="1060" cy="54" r="1.2" opacity="0.7"/>
+    </g>
+    <path d="M -40 174 Q 600 112 1240 174" fill="none" stroke="url(#rim)" stroke-width="3" filter="url(#glow)"/>
+  </g>
+
+  <text x="600" y="62" text-anchor="middle" class="mono" font-size="12" fill="#00D2FF" letter-spacing="2">CANAL ABERTO // BRASIL &amp; REMOTO INTERNACIONAL</text>
+  <text x="600" y="102" text-anchor="middle" class="title" font-size="25" fill="#FFFFFF" filter="url(#glow)">DISPONÍVEL PARA VAGAS JÚNIOR JAVA BACKEND &amp; FULL STACK</text>
+  <text x="600" y="134" text-anchor="middle" class="mono" font-size="12.5" fill="#93C5FD">Java 21 • Spring Boot • React 19 • TypeScript • Keycloak (OAuth2) • IBM DB2 • PostgreSQL</text>
+</svg>

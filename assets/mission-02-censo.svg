@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="100%" height="100%" role="img" aria-label="Mission 03 — Censo IPCF">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040c1a"/><stop offset="100%" stop-color="#0d2647"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'Consolas', 'Cascadia Code', 'SFMono-Regular', monospace; }
+    .sans { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; }
+    .p { animation: p 2.2s ease-in-out infinite; }
+    @keyframes p { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  </style>
+  <rect x="2" y="2" width="556" height="92" rx="12" fill="url(#mBg)" stroke="#00D2FF" stroke-opacity="0.55" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="24" fill="#071832" stroke="#00D2FF" stroke-width="1.2"/>
+  <circle cx="48" cy="48" r="14" fill="none" stroke="#00D2FF" stroke-width="1.5" filter="url(#glow)"/>
+  <ellipse cx="48" cy="48" rx="6" ry="14" fill="none" stroke="#38bdf8" stroke-width="1.1"/>
+  <line x1="34" y1="48" x2="62" y2="48" stroke="#38bdf8" stroke-width="1.1"/>
+  <text x="86" y="34" class="mono" font-size="11" fill="#00D2FF" letter-spacing="1.2">MISSION 03 // PRODUÇÃO &amp; RLS</text>
+  <text x="86" y="61" class="sans" font-size="22" fill="#FFFFFF">Censo IPCF</text>
+  <text x="86" y="79" class="mono" font-size="10.5" fill="#7dd3fc">NEXT.JS 16 • SUPABASE RLS • LEAFLET • ZOD</text>
+  <rect x="414" y="18" width="128" height="24" rx="12" fill="#071832" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1"/>
+  <circle cx="428" cy="30" r="3.5" fill="#38bdf8" class="p" filter="url(#glow)"/>
+  <text x="484" y="34" text-anchor="middle" class="mono" font-size="10" fill="#E0F2FE">EM PRODUÇÃO</text>
+</svg>
