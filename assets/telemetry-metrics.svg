@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="100%" role="img" aria-label="Telemetria Real e Arquitetura de Sistemas">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040b18"/>
+      <stop offset="100%" stop-color="#0A192F"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#00D2FF"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'Consolas', 'Cascadia Code', 'SFMono-Regular', monospace; }
+    .sans { font-family: 'Segoe UI', Arial, sans-serif; }
+    .num { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; }
+    .pulse { animation: pl 2.6s ease-in-out infinite; }
+    @keyframes pl { 0%,100%{ opacity:1 } 50%{ opacity:0.55 } }
+  </style>
+
+  <!-- Left Panel: Verified Emprel Telemetry -->
+  <rect x="6" y="6" width="582" height="308" rx="14" fill="url(#bgCard)" stroke="#123261" stroke-width="1.5"/>
+  <text x="28" y="38" class="mono" font-size="13" font-weight="700" fill="#00D2FF">◈ TELEMETRIA REAL (EMPREL // JUN–DEZ 2026)</text>
+  <line x1="28" y1="50" x2="564" y2="50" stroke="#1e3a8a" stroke-width="1"/>
+
+  <!-- 2x2 Metric Tiles -->
+  <g>
+    <rect x="28" y="68" width="258" height="96" rx="10" fill="#071326" stroke="#1e3a8a" stroke-width="1"/>
+    <text x="46" y="108" class="num" font-size="34" fill="#FFFFFF" filter="url(#glow)">23</text>
+    <text x="104" y="102" class="mono" font-size="12" font-weight="700" fill="#00D2FF">REPOSITÓRIOS</text>
+    <text x="46" y="140" class="mono" font-size="11" fill="#93C5FD">16 back-ends Java · 7 React/TS</text>
+
+    <rect x="306" y="68" width="258" height="96" rx="10" fill="#071326" stroke="#1e3a8a" stroke-width="1"/>
+    <text x="324" y="108" class="num" font-size="34" fill="#FFFFFF" filter="url(#glow)">154</text>
+    <text x="400" y="102" class="mono" font-size="12" font-weight="700" fill="#00D2FF">COMMITS DE CÓDIGO</text>
+    <text x="324" y="140" class="mono" font-size="11" fill="#93C5FD">249 commits totais c/ merges</text>
+
+    <rect x="28" y="180" width="258" height="96" rx="10" fill="#071326" stroke="#00D2FF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="46" y="220" class="num" font-size="34" fill="#00D2FF" filter="url(#glow)">12</text>
+    <text x="104" y="214" class="mono" font-size="12" font-weight="700" fill="#E0F2FE">SISTEMAS KEYCLOAK</text>
+    <text x="46" y="252" class="mono" font-size="11" fill="#93C5FD">OAuth2, cache e auditoria</text>
+
+    <rect x="306" y="180" width="258" height="96" rx="10" fill="#071326" stroke="#00D2FF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="324" y="220" class="num" font-size="34" fill="#00D2FF" filter="url(#glow)">94</text>
+    <text x="382" y="214" class="mono" font-size="12" font-weight="700" fill="#E0F2FE">ARQUIVOS DE TESTE</text>
+    <text x="324" y="252" class="mono" font-size="11" fill="#93C5FD">JUnit, Mockito, MockMvc, Vitest</text>
+  </g>
+  <text x="28" y="298" class="mono" font-size="11" fill="#7dd3fc">+ 13 meses anteriores em QA de Dados @Stringhini (Integridade &amp; Homologação)</text>
+
+  <!-- Right Panel: Real Architecture & Security Flow -->
+  <rect x="612" y="6" width="582" height="308" rx="14" fill="url(#bgCard)" stroke="#123261" stroke-width="1.5"/>
+  <text x="634" y="38" class="mono" font-size="13" font-weight="700" fill="#00D2FF">◈ PADRÕES DE ARQUITETURA &amp; ENGENHARIA</text>
+  <line x1="634" y1="50" x2="1170" y2="50" stroke="#1e3a8a" stroke-width="1"/>
+
+  <!-- Flow Nodes -->
+  <g>
+    <rect x="634" y="68" width="536" height="54" rx="9" fill="#071326" stroke="#1e3a8a" stroke-width="1"/>
+    <circle cx="654" cy="95" r="4" fill="#00D2FF" class="pulse"/>
+    <text x="670" y="90" class="mono" font-size="11.5" font-weight="700" fill="#00D2FF">INTERFACE &amp; CONTROLE DE ACESSO</text>
+    <text x="670" y="109" class="sans" font-size="12.5" fill="#E2E8F0">React 19 / Next.js 16 • Keycloak OAuth2 • JWT • Anti-IDOR &amp; Zod</text>
+
+    <line x1="902" y1="122" x2="902" y2="136" stroke="#00D2FF" stroke-opacity="0.6" stroke-width="1.5"/>
+
+    <rect x="634" y="136" width="536" height="54" rx="9" fill="#071326" stroke="#1e3a8a" stroke-width="1"/>
+    <circle cx="654" cy="163" r="4" fill="#38bdf8"/>
+    <text x="670" y="158" class="mono" font-size="11.5" font-weight="700" fill="#38bdf8">DOMÍNIO &amp; ESTABILIZAÇÃO LEGADO</text>
+    <text x="670" y="177" class="sans" font-size="12.5" fill="#E2E8F0">Java 21 / Spring Boot • BigDecimal • DateTimeFormatter • @SessionScoped</text>
+
+    <line x1="902" y1="190" x2="902" y2="204" stroke="#00D2FF" stroke-opacity="0.6" stroke-width="1.5"/>
+
+    <rect x="634" y="204" width="536" height="54" rx="9" fill="#071326" stroke="#1e3a8a" stroke-width="1"/>
+    <circle cx="654" cy="231" r="4" fill="#7dd3fc"/>
+    <text x="670" y="226" class="mono" font-size="11.5" font-weight="700" fill="#7dd3fc">PERSISTÊNCIA, AUDITORIA &amp; CI</text>
+    <text x="670" y="245" class="sans" font-size="12.5" fill="#E2E8F0">IBM DB2 (Whitelist DAOs) • PostgreSQL (Flyway / RLS) • Envers • Trivy</text>
+  </g>
+  <text x="634" y="298" class="mono" font-size="11" fill="#7dd3fc">Sem porcentagens fictícias: métricas e práticas ancoradas em entregas reais.</text>
+</svg>

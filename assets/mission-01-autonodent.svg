@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 96" width="100%" height="100%" role="img" aria-label="Mission 01 — AutonoDent">
+  <defs>
+    <linearGradient id="mBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040c1a"/><stop offset="100%" stop-color="#0d2647"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .mono { font-family: 'Consolas', 'Cascadia Code', 'SFMono-Regular', monospace; }
+    .sans { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; }
+    .p { animation: p 2.2s ease-in-out infinite; }
+    @keyframes p { 0%,100%{opacity:1} 50%{opacity:0.35} }
+  </style>
+  <rect x="2" y="2" width="556" height="92" rx="12" fill="url(#mBg)" stroke="#00D2FF" stroke-opacity="0.55" stroke-width="1.4"/>
+  <circle cx="48" cy="48" r="24" fill="#071832" stroke="#00D2FF" stroke-width="1.2"/>
+  <circle cx="48" cy="48" r="16" fill="none" stroke="#38bdf8" stroke-dasharray="3 3" stroke-width="1"/>
+  <path d="M 40 42 C 40 36, 56 36, 56 42 C 56 48, 53 58, 50 58 C 48 58, 48 51, 48 51 C 48 51, 48 58, 46 58 C 43 58, 40 48, 40 42 Z" fill="none" stroke="#00D2FF" stroke-width="1.8" filter="url(#glow)"/>
+  <text x="86" y="34" class="mono" font-size="11" fill="#00D2FF" letter-spacing="1.2">MISSION 01 // JAVA + REACT SAAS</text>
+  <text x="86" y="61" class="sans" font-size="22" fill="#FFFFFF">AutonoDent</text>
+  <text x="86" y="79" class="mono" font-size="10.5" fill="#7dd3fc">JAVA 21 • SPRING BOOT 4 • REACT 19 • FLYWAY</text>
+  <rect x="392" y="18" width="150" height="24" rx="12" fill="#071832" stroke="#00D2FF" stroke-opacity="0.6" stroke-width="1"/>
+  <circle cx="406" cy="30" r="3.5" fill="#00D2FF" class="p" filter="url(#glow)"/>
+  <text x="472" y="34" text-anchor="middle" class="mono" font-size="10" fill="#E0F2FE">20 TESTES · PRIVADO</text>
+</svg>
