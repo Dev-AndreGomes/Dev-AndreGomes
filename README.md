@@ -38,28 +38,28 @@ Buscando minha primeira oportunidade efetiva (**nível júnior**) em **Backend J
 
 <table>
 <tr>
-<td width="54%" valign="top">
+<td width="50%" valign="top">
 
 <h3>EMPREL · Estágio em Desenvolvimento Full Stack</h3>
 <p><i>mai/2026 – atual · Sistemas corporativos, cadastrais e tributários</i></p>
 
 <ul>
-  <li><b>Escala multi-repositório:</b> atuação em <b>23 repositórios</b> (16 back-ends Java e 7 front-ends React/TS), somando <b>154 commits de código</b> e <b>94 arquivos de testes</b> (JUnit, Mockito, MockMvc, Vitest e Testing Library).</li>
-  <li><b>Keycloak &amp; OAuth2:</b> padronização de acesso, permissões granulares, cache em memória e auditoria em <b>12 sistemas</b> (legados JSF e módulos Spring Boot + React), com segregação hierárquica de papéis.</li>
-  <li><b>Estabilização de legado:</b> desacoplamento de <code>FacesContext</code> para viabilizar testes unitários, troca de <code>SimpleDateFormat</code> estático por <code>DateTimeFormatter</code>, correção de <code>@SessionScoped</code>, ajustes no Hibernate Envers, whitelist em DAOs DB2 e Trivy no CI.</li>
-</ul>
-
-<h3>Stringhini Varejo Inteligente · Estágio em QA de Dados</h3>
-<p><i>out/2024 – out/2025 (13 meses) · Remoto</i></p>
-
-<ul>
-  <li>Auditoria de integridade de dados cadastrais em banco (Master Data de produtos e embalagens) e homologação funcional no <b>Involves Eye3</b> antes de subir para produção.</li>
+  <li><b>23 repositórios</b> (16 Java + 7 React/TS), <b>154 commits de código</b> e <b>94 arquivos de testes</b> (JUnit, Mockito, MockMvc, Vitest, Testing Library).</li>
+  <li><b>Keycloak &amp; OAuth2:</b> acesso, permissões granulares, cache em memória e auditoria em <b>12 sistemas</b> (legado JSF + Spring Boot / React).</li>
+  <li><b>Legado &amp; Segurança:</b> desacoplamento de <code>FacesContext</code>, <code>DateTimeFormatter</code>, correção de <code>@SessionScoped</code>, Hibernate Envers, whitelist DB2 e Trivy.</li>
 </ul>
 
 </td>
-<td width="46%" valign="top">
+<td width="50%" valign="top">
 
 <img src="./assets/cockpit-blueprint.svg" width="100%" alt="Systems HUD — Stack Comprovada" />
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<b>Stringhini Varejo Inteligente · Estágio em QA de Dados</b> <i>(out/2024 – out/2025 · 13 meses · Remoto):</i> Auditoria de integridade cadastral em banco (Master Data de produtos e embalagens) e homologação funcional no <b>Involves Eye3</b> antes da subida para produção.
 
 </td>
 </tr>

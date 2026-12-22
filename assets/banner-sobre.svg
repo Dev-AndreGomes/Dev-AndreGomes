@@ -18,13 +18,9 @@
   <style>
     .mono { font-family: 'Consolas', 'Cascadia Code', 'SFMono-Regular', monospace; }
     .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: 800; letter-spacing: 2.5px; }
-    .pulse { animation: p 2.4s ease-in-out infinite; }
-    @keyframes p { 0%,100%{ opacity:1 } 50%{ opacity:0.35 } }
   </style>
   <rect x="4" y="6" width="1192" height="72" rx="12" fill="url(#bgBar)" stroke="#123261" stroke-width="1.3"/>
   <rect x="4" y="6" width="1192" height="2" rx="1" fill="url(#lineCyan)"/>
-  <circle cx="96" cy="24" r="1.2" fill="#93C5FD" class="pulse"/>
-  <circle cx="1110" cy="58" r="1.4" fill="#00D2FF" class="pulse"/>
   <rect x="26" y="25" width="110" height="34" rx="8" fill="#0f2544" stroke="#00D2FF" stroke-width="1"/>
   <text x="81" y="46" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#00D2FF">SECTOR 01</text>
   <text x="158" y="49" class="title" font-size="22" fill="#FFFFFF" filter="url(#glow)">FLIGHT LOG // EXPERIÊNCIA &amp; ENGENHARIA</text>
