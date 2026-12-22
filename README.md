@@ -172,10 +172,7 @@ Plataforma oficial de recenseamento, portal do membro e painel administrativo em
 </p>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Repo_Privado-0A192F?style=for-the-badge&logo=github&logoColor=00D2FF" alt="Repositório Privado Censo IPCF" />
-  <a href="https://ipcfdados.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/VER_ONLINE-00D2FF?style=for-the-badge&logo=vercel&logoColor=0A192F" alt="Ver Online Censo IPCF" />
-  </a>
+  <img src="https://img.shields.io/badge/Sistema_Privado-0A192F?style=for-the-badge&logo=github&logoColor=00D2FF" alt="Sistema Privado Censo IPCF" />
 </div>
 
 </td>
